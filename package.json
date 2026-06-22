@@ -50,10 +50,10 @@
     "cross-env": "^3.1.3",
     "css-loader": "^0.27.3",
     "del-cli": "^0.2.0",
-    "firebase-tools": "^3.2.0",
+    "firebase-tools": "^15.22.1",
     "html-loader": "^0.4.4",
     "istanbul-instrumenter-loader": "^2.0.0",
-    "karma": "^1.5.0",
+    "karma": "^6.4.4",
     "karma-chai": "^0.1.0",
     "karma-coverage": "^1.1.1",
     "karma-mocha": "^1.3.0",
@@ -72,7 +72,7 @@
     "tslint-react": "^2.5.0",
     "typescript": "^2.1.6",
     "webpack": "^2.3.2",
-    "webpack-dev-server": "^2.4.2"
+    "webpack-dev-server": "^5.2.5"
   },
   "dependencies": {
     "material-remixer": "^1.0.0"
